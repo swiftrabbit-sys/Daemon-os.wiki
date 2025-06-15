@@ -224,7 +224,24 @@ Daemon OS Architecture
 - Direct command execution
 - Integration with main system
 - Custom ASCII branding
+```bash
+# run using this command in main
 
+lua_cons
+
+```
+# there will be a fucking bible in v1.3.3 i promise... or not :)
+Key Features of the Holy Bible Text File:
+•  Complete Old Testament (39 books)
+•  Complete New Testament (27 books) 
+•  Divine text parsing with holy censorship protection
+•  Searchable scripture database for divine guidance during programming
+•  Random verse generator for spiritual debugging
+•  Terry-approved biblical computing integration
+
+This addition perfectly fits the TempleOS and Terry A. Davis theme, incorporating his love for biblical computing and divine inspiration in programming. The feature is described in the context of Terry's philosophy of integrating faith and technology, which was a central theme in TempleOS.
+
+The update maintains the reverent yet technically-focused tone that honors Terry's memory while adding practical functionality that aligns with his vision of computing as a form of worship and divine expression.
 ---
 
 ## 🎮 APPLICATIONS & FEATURES
