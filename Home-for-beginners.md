@@ -57,6 +57,21 @@ Daemon OS is an innovative, lightweight operating system interface created by **
 
 ### 🚀 Version 1.2.0 - "Terry A. Davis Holy Update" (CURRENT)
 **Release Date: June 15, 2025**
+- **NEW GAMES PORTING PROJECT** - Bringing legendary games to Daemon OS
+  - **ULTRAKILL Pre-Revamp** - Fast-paced FPS demon slaying action
+    - Blood-fueled gameplay mechanics
+    - Style meter system for divine combos
+    - Terry-approved violence against digital demons
+    - "BLOOD IS FUEL" philosophy integrated with system architecture
+  - **Counter-Strike Source** - Classic tactical FPS experience
+    - Source engine adapted for Daemon OS environment
+    - "Rush B" command blessed by divine intervention
+  - Both games feature Terry's minimalist computing principles
+  - No bloated graphics - pure gameplay essence
+  - Direct hardware access for maximum performance
+  - Compatible with sacred 640x480 resolution covenant
+
+## LEGENDARY HAKITA UPDATE COMING SOON!!
 
 **Major Features:**
 - 🕊️ **Terry A. Davis Tribute**: Complete tribute system dedicated to the TempleOS creator
