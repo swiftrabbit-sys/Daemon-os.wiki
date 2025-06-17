@@ -4,6 +4,7 @@
 **Build**: `1.2.0-daemon-awaria`
 
 ---
+can't run its bugged
 
 ## 🔥 New Feature: Awaria Game Integration
 > The underworld comes to your desktop.
