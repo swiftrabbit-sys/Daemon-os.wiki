@@ -17,7 +17,7 @@
   
 
 ---
-its bugged, can't run
+its bugged, can't run fixing de issue :smiling_imp: 
 ---
 
 ## 🧰 Fixes & Optimizations
